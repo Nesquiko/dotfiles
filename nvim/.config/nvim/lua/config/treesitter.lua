@@ -30,6 +30,7 @@ treesitter.install({
 	"css",
 	"diff",
 	"dockerfile",
+	"elixir",
 	"gitignore",
 	"graphql",
 	"go",

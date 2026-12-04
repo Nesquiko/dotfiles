@@ -8,6 +8,7 @@ local to_install = {
 	"rust_analyzer",
 	"tailwindcss",
 	"bashls",
+	"expert",
 	"marksman",
 	-- "kotlin_lsp",
 	-- "jdtls",
